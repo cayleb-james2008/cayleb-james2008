@@ -22,7 +22,7 @@ Portfolio and résumé: [cayleb-james2008.github.io](https://cayleb-james2008.gi
 
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/contrib3d-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/generated/contrib3d-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/generated/contrib3d-dark.svg"><img src="assets/generated/contrib3d-light.svg" alt="A 3D isometric bar chart of my GitHub contributions over the last 12 months, one tower per day, with heights on a square-root scale so a few very busy days do not flatten the rest."></picture></p>
 
-<p align="center"><sub><!--numbers:start-->1,902 contributions in the last 12 months (2025-11-30 to 2026-12-01): 1,829 commits, 67 pull requests, 24 active days. Busiest day 367, on 2026-11-18. Current streak 16 days; longest streak 16 days (2026-11-16 to 2026-12-01).<!--numbers:end--></sub></p>
+<p align="center"><sub><!--numbers:start-->1,912 contributions in the last 12 months (2025-11-30 to 2026-12-01): 1,839 commits, 67 pull requests, 24 active days. Busiest day 367, on 2026-11-18. Current streak 16 days; longest streak 16 days (2026-11-16 to 2026-12-01).<!--numbers:end--></sub></p>
 
 <h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/section-4-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/section-4-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/section-4-dark.svg"><img src="assets/section-4-light.svg" alt="Stack"></picture></h3>
 
