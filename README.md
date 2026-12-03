@@ -16,6 +16,12 @@ For complex tasks, I split work across specialized agents in isolated git worktr
 
 **Ergon**: Self-hosted Rust and React personal workforce agent platform that learns employee workflows, synthesizes sandbox-tested tools, and gates consequential actions via desktop or `/phone` approvals. [Source](https://github.com/cayleb-james2008/ergon) · [Project page](https://cayleb-james2008.github.io/projects/ergon.html) · [Browser preview](https://cayleb-james2008.github.io/demos/ergon/)
 
+**Plain Assembly Guide**: A Claude skill that turns a confusing assembly manual into numbered, plain-language steps. It came from a real job: making a 57-page booth installation manual readable. [Source](skills/plain-assembly-guide) · [Before and after](skills/README.md)
+
+| Before: manual pages 17 and 18 | After: step 9 of the guide |
+| --- | --- |
+| <img src="assets/examples/booth-before.png" alt="Two pages of the original manual: line drawings, part codes and a hex key icon, with no written instructions." width="400"> | <img src="assets/examples/booth-after.png" alt="Step 9 of the new guide: bolts and tools listed, two written actions, a warning about what the manual does not show, a checkpoint, and the drawings." width="400"> |
+
 Portfolio and résumé: [cayleb-james2008.github.io](https://cayleb-james2008.github.io/)
 
 <h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/section-3-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/section-3-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/section-3-dark.svg"><img src="assets/section-3-light.svg" alt="In numbers"></picture></h3>
