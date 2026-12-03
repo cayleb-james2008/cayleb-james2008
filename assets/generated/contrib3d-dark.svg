@@ -379,6 +379,8 @@
 <g transform="translate(784.23 172.77)" style="--h:8.2px;--d:2s"><g transform="matrix(10.98 1.37 0 1 0 0)"><rect class="r b1" y="-8.2" width="1" height="8.2"/></g><g transform="matrix(5.48 -10.98 0 1 10.98 1.37)"><rect class="r c1" y="-8.2" width="1" height="8.2"/></g><use class="T a1" href="#tp" y="-8.2"/></g>
 <g transform="translate(777.38 186.5)" style="--h:8.2px;--d:2.02s"><g transform="matrix(10.98 1.37 0 1 0 0)"><rect class="r b1" y="-8.2" width="1" height="8.2"/></g><g transform="matrix(5.48 -10.98 0 1 10.98 1.37)"><rect class="r c1" y="-8.2" width="1" height="8.2"/></g><use class="T a1" href="#tp" y="-8.2"/></g>
 <g transform="translate(770.54 200.23)" style="--h:23.48px;--d:2.05s"><g transform="matrix(10.98 1.37 0 1 0 0)"><rect class="r b3" y="-23.48" width="1" height="23.48"/></g><g transform="matrix(5.48 -10.98 0 1 10.98 1.37)"><rect class="r c3" y="-23.48" width="1" height="23.48"/></g><use class="T a3" href="#tp" y="-23.48"/></g>
+<use href="#zt" x="763.69" y="213.96"/>
+<use href="#zt" x="756.84" y="227.68"/>
 <text class="m" transform="translate(38.08 194.31) rotate(7.11)">Dec</text>
 <text class="m" transform="translate(92.99 201.16) rotate(7.11)">Jan ’26</text>
 <text class="m" transform="translate(147.9 208) rotate(7.11)">Feb</text>
