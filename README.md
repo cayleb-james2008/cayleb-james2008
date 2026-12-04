@@ -12,7 +12,7 @@ For complex tasks, I split work across specialized agents in isolated git worktr
 
 **OpenBell**: Single-binary Rust trading research and Kalshi v2 terminal with L2 orderbook analysis, walk-forward strategy screening, shadow execution, and fail-closed risk rails. [Source](https://github.com/cayleb-james2008/openbell) · [Project page](https://cayleb-james2008.github.io/projects/openbell.html)
 
-**Fleet**: Cross-harness multi-agent swarm and recursive self-improvement orchestration plugin with live board telemetry, gate tracking, forensic transcript traces, and git worktree diffs. [Source](https://github.com/cayleb-james2008/fleet) · [Project page](https://cayleb-james2008.github.io/projects/fleet.html) · [Browser simulator](https://cayleb-james2008.github.io/demos/fleet/)
+**Fleet**: Multi-agent swarm command center for Antigravity, OpenCode, Claude Code, and Hermes, with live progress, questions that need you, a screenshot timeline, team messaging, and cross-harness sync and recall. [Source](https://github.com/cayleb-james2008/fleet) · [Project page](https://cayleb-james2008.github.io/projects/fleet.html) · [Browser simulator](https://cayleb-james2008.github.io/demos/fleet/)
 
 **Ergon**: Self-hosted Rust and React personal workforce agent platform that learns employee workflows, synthesizes sandbox-tested tools, and gates consequential actions via desktop or `/phone` approvals. [Source](https://github.com/cayleb-james2008/ergon) · [Project page](https://cayleb-james2008.github.io/projects/ergon.html) · [Browser preview](https://cayleb-james2008.github.io/demos/ergon/)
 
