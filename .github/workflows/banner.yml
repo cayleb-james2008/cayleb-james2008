@@ -1,4 +1,4 @@
-# Regenerates assets/banner.svg daily from the account's public contribution calendar.
+# Refreshes the contribution lights in assets/banner.svg daily from the account's contribution calendar.
 name: banner
 
 on:
@@ -22,10 +22,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Render banner
+      - name: Update contribution lights
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/banner.py
+        run: python3 scripts/contrib.py
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
