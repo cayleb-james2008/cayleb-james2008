@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Keeps the contribution lights in assets/banner.svg current: the last 12 weeks of GitHub contributions,
-drawn as a grid of lights in the window sky. Reads daily counts with GITHUB_TOKEN; rewrites only the
+drawn as a small panel in the window. Reads daily counts with GITHUB_TOKEN; rewrites only the
 part of the svg between the <!--c--> markers."""
 import json
 import os
@@ -8,10 +8,10 @@ import pathlib
 import re
 import urllib.request
 
-LOGIN, WEEKS, X0, Y0, PITCH = "cayleb-james2008", 12, 168, 13, 4
+LOGIN, WEEKS, X0, Y0, PITCH, CELL = "cayleb-james2008", 12, 172.4, 17.6, 3.55, 2.8
 QUERY = ("query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{"
          "contributionDays{contributionCount weekday}}}}}}")
-COLORS = ["#4a4a9a", "#2b7a4b", "#2fa05a", "#3fd068", "#7bf0a0"]
+COLORS = ["#1c2430", "#0e4429", "#006d32", "#26a641", "#39d353"]  # GitHub dark greens
 
 
 def fetch(token):
@@ -30,13 +30,9 @@ def level(c):
 
 
 def rects(levels):
-    """levels: {(week, weekday): 0..4}. Level 0 is a dim light so the grid shape stays visible."""
-    out = []
-    for (i, j), lv in sorted(levels.items()):
-        extra = f' class="cs" style="animation-delay:-{(i * 7 + j * 3) % 5}s"' if lv == 4 else ""
-        op = ' fill-opacity=".35"' if lv == 0 else ""
-        out.append(f'<rect x="{X0 + i * PITCH}" y="{Y0 + j * PITCH}" width="3" height="3" fill="{COLORS[lv]}"{op}{extra}/>')
-    return "".join(out)
+    """levels: {(week, weekday): 0..4}. Still squares, one per day."""
+    return "".join(f'<rect x="{X0 + i * PITCH:g}" y="{Y0 + j * PITCH:g}" width="{CELL}" height="{CELL}" rx=".5" fill="{COLORS[lv]}"/>'
+                   for (i, j), lv in sorted(levels.items()))
 
 
 def main(path="assets/banner.svg"):
