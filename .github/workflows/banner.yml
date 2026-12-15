@@ -1,9 +1,7 @@
-# Refreshes the contribution lights in assets/banner.svg daily from the account's contribution calendar.
+# Refreshes assets/banner.svg from the contribution calendar. Manual only: it used to run daily and commit to main every day.
 name: banner
 
 on:
-  schedule:
-    - cron: "23 4 * * *"
   workflow_dispatch:
 
 permissions:
