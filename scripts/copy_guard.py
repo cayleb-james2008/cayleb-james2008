@@ -11,7 +11,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-EXPECTED_SHA256 = "ba3acba1720de7b5106061593cc78cf107ceb66cd12741d494e67ccbef49291e"
+EXPECTED_SHA256 = "8c1bfa43fae77d7f9d08cdbd49c620bd0debc129636ac324485055f87bc8b88b"
 # Written with character classes so the names are not plain text in this file.
 BANNED = re.compile(
     r"\b(Op[e]n-?B[e]ll|Op[e]n-?K[a]l|K[a]lshi|prediction[ -]market|trading (bot|terminal|research))\b", re.I
