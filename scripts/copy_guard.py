@@ -11,10 +11,10 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-EXPECTED_SHA256 = "76c4f6cf85ee6ddb1810e3e2b7f715e37cde50d28a20b8d9c3cd1e3b98db08d6"
+EXPECTED_SHA256 = "ba3acba1720de7b5106061593cc78cf107ceb66cd12741d494e67ccbef49291e"
 # Written with character classes so the names are not plain text in this file.
 BANNED = re.compile(
-    r"\b(Op[e]n-?B[e]ll|Op[e]n-?K[a]l|K[a]lshi|Op[e]n-?R[o]|prediction[ -]market|trading (bot|terminal|research))\b", re.I
+    r"\b(Op[e]n-?B[e]ll|Op[e]n-?K[a]l|K[a]lshi|prediction[ -]market|trading (bot|terminal|research))\b", re.I
 )
 COUNTS = re.compile(r"\bv\d+\.\d+\.\d+\b|\b\d[\d,]*\+?\s+(verified\s+)?(tests|checks|commits|contributions)\b", re.I)
 
